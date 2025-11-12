@@ -1,0 +1,133 @@
+.shows-content {
+    margin: 10% 0 0 5%;
+    color: rgb(255, 255, 255);
+}
+p{
+    line-height: 1.5rem;
+}
+.h1 {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    color: white;
+}
+
+.netflix-section {
+  margin-bottom: 3rem;
+  color: white;
+}
+
+.netflix-head {
+  margin: 1rem 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #e50914;
+  padding-left: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+.netflix-scroll-container {
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.netflix-scroll-track {
+  display: flex;
+  gap: 1rem;
+  animation: netflix-scroll 45s linear infinite;
+}
+
+
+.netflix-card {
+  position: relative;
+  flex: 0 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.netflix-img {
+  width: 230px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: all 0.4s ease;
+}
+
+
+.netflix-card:hover .netflix-img {
+  transform: scale(1.1) rotate(-1deg);
+  filter: brightness(1.15);
+  box-shadow: 0 10px 25px rgba(229, 9, 20, 0.4);
+}
+
+
+.netflix-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.0);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.netflix-card:hover .netflix-overlay {
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 1;
+}
+
+@keyframes netflix-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.netflix-scroll-track:hover {
+  animation-play-state: paused;
+}
+
+@media (max-width: 1024px) {
+  .netflix-img {
+    width: 190px;
+    height: 120px;
+  }
+  .netflix-head {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .netflix-img {
+    width: 160px;
+    height: 100px;
+  }
+  .netflix-scroll-track {
+    animation-duration: 35s;
+  }
+  .netflix-head {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .netflix-img {
+    width: 130px;
+    height: 80px;
+  }
+  .netflix-head {
+    font-size: 1rem;
+  }
+}

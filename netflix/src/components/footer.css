@@ -1,0 +1,158 @@
+.hf-container {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.hf-hero {
+  background-color: #E50914; 
+  color: #fff;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.hf-hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hf-heading {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+}
+
+.hf-input-group {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hf-email-input {
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  width: 300px;
+  max-width: 100%;
+  border: 2px solid #080808;
+  border-radius: 4px;
+}
+
+.hf-get-started {   
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.hf-get-started:hover {
+  opacity: 0.9;
+}
+
+/* --- Footer section --- */
+.hf-footer {
+  background-color: #141414;
+  color: #757575;
+  padding: 3rem 2rem 2rem;
+}
+
+.hf-footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.hf-logo {
+  color: #E50914;
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.hf-region {
+  font-size: 0.9rem;
+}
+
+.hf-language-selector select {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #757575;
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.hf-footer-links {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.hf-column h3 {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.hf-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hf-column ul li {
+  margin-bottom: 0.75rem;
+}
+
+.hf-column ul li a {
+  color: #757575;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.hf-column ul li a:hover {
+  text-decoration: underline;
+  color: #fff;
+}
+
+.hf-footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: #757575;
+}
+
+/* --- Responsive adjustments --- */
+@media (max-width: 768px) {
+  .hf-heading {
+    font-size: 2rem;
+  }
+  .hf-input-group {
+    flex-direction: column;
+  }
+  .hf-email-input, .hf-get-started {
+    width: 100%;
+    max-width: 100%;
+  }
+  .hf-footer-links {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hf-hero {
+    padding: 3rem 1rem;
+  }
+  .hf-heading {
+    font-size: 1.6rem;
+  }
+  .hf-footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
