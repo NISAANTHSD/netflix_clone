@@ -12,7 +12,7 @@ const Login = () => {
   const navigate = useNavigate();
 
   const handleLogin = () => {
-    if (username === 'nisaanth@gmail.com' && password === '2007') {
+    if (username && password) {
       login(username);
       navigate('/home');
     } else {
@@ -34,11 +34,11 @@ const Login = () => {
   return (
     <div style={backgroundStyle}>
       <div style={{ background: "rgba(49, 47, 47, 0.8)", padding: "20px", borderRadius: "10px" }}>
-       <div className="login">
+       <form onSubmit={handleLogin} className="login">
       <h2 className='Login'>Login</h2>
       <input
-        type="text"
-        placeholder="Enter username"
+        type="email"
+        placeholder="Enter email"
         value={username}
         onChange={(e) => setUsername(e.target.value)}
       />
@@ -48,8 +48,8 @@ const Login = () => {
         value={password}
         onChange={(e) => setPassword(e.target.value)}
       />
-      <button onClick={handleLogin} className='login-button'>Login</button>
-    </div>
+      <button type='submit' className='login-button'>Login</button>
+    </form>
       </div>
     </div>
   );
