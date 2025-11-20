@@ -1,4 +1,4 @@
-import './Navbar.css'
+import './navbar.css'
 import { Link } from 'react-router-dom'
 import useStore from '../pages/store'
 import { BiLogOut } from "react-icons/bi";
